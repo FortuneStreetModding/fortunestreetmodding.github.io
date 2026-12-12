@@ -20,24 +20,20 @@ backgrounds: backgrounds.yml
       urls:
       - https://nikkums.io/cswt/Maps/BloonCircles.zip
   1:
-    TheWap.zip:
-      urls:
-      - https://nikkums.io/cswt/Maps/TheWap.zip
     lumaslanding.zip:
       urls:
       - https://nikkums.io/cswt/Maps/lumaslanding.zip
     Mindgames.zip:
       urls:
       - https://nikkums.io/cswt/Maps/Mindgames.zip
-    smg2_spacestorm.zip:
-      urls:
-      - https://nikkums.io/cswt/Maps/smg2_spacestorm.zip
     ToadetteBikeRally.zip:
       urls:
       - https://nikkums.io/cswt/Maps/ToadetteBikeRally.zip
     arrowhead.zip:
       urls:
       - https://nikkums.io/cswt/Maps/arrowhead.zip
+    placeholder.zip:
+    placeholder.zip:
   2:
     placeholder.zip:
     placeholder.zip:
