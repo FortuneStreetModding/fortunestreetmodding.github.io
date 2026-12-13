@@ -50,12 +50,10 @@ backgrounds: backgrounds.yml
     Ennesan20.zip:
       urls:
       - https://nikkums.io/cswt/Maps/Ennesan20.zip
-    EternaCity.zip:
-      urls:
-      - https://nikkums.io/cswt/Maps/EternaCity.zip
     Sandsea.zip:
       urls:
       - https://nikkums.io/cswt/Maps/Sandsea.zip
+    placeholder.zip:
     placeholder.zip:
     placeholder.zip:
   1:
