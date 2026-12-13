@@ -327,9 +327,6 @@ backgrounds: backgrounds.yml
     WiiU.zip:
       urls:
       - https://nikkums.io/cswt/Maps/WiiU.zip
-    Yevon.zip:
-      urls:
-      - https://nikkums.io/cswt/Maps/Yevon.zip
     Yoshi.zip:
       urls:
       - https://nikkums.io/cswt/Maps/Yoshi.zip
