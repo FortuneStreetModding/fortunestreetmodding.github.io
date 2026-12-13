@@ -64,6 +64,11 @@ tourMode:
   opponent3: Luigi
   clearRank: 2
 changelog:
+  - version: 5
+    changed:
+      - Removed doors, replaced with Event 51
+      - Path added connecting Avant Heim to Red Moon in State 2
+      - Minor changes to square positions to fit within board size constraints, pathing otherwise unaffected
   - version: 4
     changed:
       - Salary increment decreased from 200 to 175
