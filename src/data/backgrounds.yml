@@ -1189,8 +1189,158 @@
   - https://nikkums.io/cswt/Backgrounds/pacparty_mirageoasis.background.zip
   mapIcon: pacparty_p804
   name: Mirage Oasis
+- background: pacparty_spookyhallow
+  download:
+  - https://nikkums.io/cswt/Backgrounds/pacparty_spookyhallow.background.zip
+  - https://drive.google.com/uc?export=download&id=1s0ADP5NcAUcF4VSZdOQKcvxAKOOzewYn
+  mapIcon: pacparty_p803
+  name: Spooky Hallow
 - background: bg109altSE
   download:
   - https://nikkums.io/cswt/Backgrounds/bg109altSE.background.zip
   mapIcon: paydayexpress
   name: bg109altSE
+- background: YHtWtG
+  name: You Have to Win the Game (Towers)
+  download:
+  - https://nikkums.io/cswt/Backgrounds/YHtWtG.background.zip
+  mapIcon: YHtWtG
+  music:
+    map: YHtWtG_Kicks.50
+    targetMet: YHtWtG_Moves.50
+    bankruptcy: YHtWtG_Lose.50
+    win: YHtWtG_Win.50 #its non looping on purpose don't worry
+- background: balatro
+  name: Balatro (2D)
+  download:
+  - https://nikkums.io/cswt/Backgrounds/BalatroBoard.background.zip
+  mapIcon: bal_btd6_0
+  music:
+    map: Balatro.75
+- background: bg001fixed
+  download:
+  - https://nikkums.io/cswt/Backgrounds/bg001fixed.background.zip
+  mapIcon: bg001fixed
+  name: bg001fixed
+- background: bg002fixed
+  download:
+  - https://nikkums.io/cswt/Backgrounds/bg002fixed.background.zip
+  mapIcon: bg002fixed
+  name: bg002fixed
+- background: bg005fixed
+  download:
+  - https://nikkums.io/cswt/Backgrounds/bg005fixed.background.zip
+  mapIcon: bg005fixed
+  name: bg005fixed
+- background: bg007fixed
+  download:
+  - https://nikkums.io/cswt/Backgrounds/bg007fixed.background.zip
+  mapIcon: bg007fixed
+  name: bg007fixed
+- background: bg101fixed
+  download:
+  - https://nikkums.io/cswt/Backgrounds/bg101fixed.background.zip
+  mapIcon: bg101fixed
+  name: bg101fixed
+- background: bg102fixed
+  download:
+  - https://nikkums.io/cswt/Backgrounds/bg102fixed.background.zip
+  mapIcon: bg102fixed
+  name: bg102fixed
+- background: bg001_YC
+  download:
+  - https://nikkums.io/cswt/Backgrounds/bg001_YC.background.zip
+  mapIcon: bg001_YC
+  name: bg001_YC
+- background: beach
+  download:
+  - https://nikkums.io/cswt/Backgrounds/beach.background.zip
+  mapIcon: beach
+  name: beach
+- background: Skyloft
+  name: Skyloft
+  download:
+  - https://nikkums.io/cswt/Backgrounds/Skyloft.background.zip
+  - https://drive.google.com/uc?export=download&id=17bC678QVHO07HT3p3594Zj2C9x3LhHMK
+  mapIcon: GoddessCrest
+  music:
+      map: SkyloftMain.80
+      auction: SkyloftAuction.80
+      badVentureCard: SkyloftBadVenture.80
+      bankruptcy: SkyloftBankrupt.80
+      dartOfGold: A_SkyloftDoG.90
+      domination: SkyloftDomination.80
+      forcedBuyout: SkyloftBuyout.80
+      guestAppear: SkyloftAppear.80
+      guestLeave: SkyloftLeave.80
+      memoryBlock: A_SkyloftMemory.80
+      promotionMario: SkyloftPromotion.80
+      promotionDragonQuest: SkyloftPromotion.80
+      promotionMii: SkyloftPromotion.80
+      roundTheBlocks: A_SkyloftBlocks.90
+      roundTheBlocks777: Skyloft777.80
+      roundTheBlocksWin: SkyloftBlocksWin.80
+      slurpodromeRace: SkyloftRace.80
+      slurpodromeSelect: A_SkyloftSelect.80
+      slurpodromeStart: SkyloftRaceStart.80
+      slurpodromeWin: SkyloftRaceEnd.80
+      stock: SkyloftStock.80
+      takeAbreak: SkyloftBreak.80
+      targetMet: SkyloftTarget.80
+      ventureCards: SkyloftVenture.90
+      win: SkyloftWin.80
+- background: bgwatch
+  name: Monkey Watch
+  download:
+  - https://nikkums.io/cswt/Backgrounds/bgwatch.background.zip
+  mapIcon: MonkeyWatch
+- background: lumaslanding
+  name: lumaslanding
+  download:
+  - https://nikkums.io/cswt/Backgrounds/lumaslanding.background.zip
+  mapIcon: lumas
+- background: smg2_spacestorm
+  name: Space Storm Galaxy
+  download:
+  - https://nikkums.io/cswt/Backgrounds/smg2_spacestorm.background.zip
+  - https://drive.google.com/uc?export=download&id=1-xITxwedFOgtwUx-dJidXGJ-OSN7HoPO
+  mapIcon: ismg2_spacest
+- background: MLRPG6_fortzokket
+  name: Fortress Zokket
+  download:
+  - https://nikkums.io/cswt/Backgrounds/MLRPG6_fortzokket.background.zip
+  - https://drive.google.com/uc?export=download&id=1I0EuPMwlru6YYWSIPW9RqhvH4NyPbJlo
+  mapIcon: iMLRPG6_fortz
+- background: flowercup
+  name: Flower Cup Tournament
+  download:
+  - https://nikkums.io/cswt/Backgrounds/flowercup.background.zip
+  mapIcon: msm
+  music:
+      map: msm_BGM.80
+      stock: msm_stock.80
+      ventureCards: msm_ventureCards.80
+      auction: msm_auction.80
+      targetMet: msm_targetMet.80
+      badVentureCard: msm_badVentureBankrupt.80
+      dartOfGold: A_msm_DoG.65
+      bankruptcy: msm_badVentureBankrupt.80
+      memoryBlock: A_msm_memoryBlock.80
+      promotionMario: msm_promotion.80
+      promotionDragonQuest: msm_promotion.80
+      promotionMii: msm_promotion.80
+      roundTheBlocks: A_msm_roundTheBlocks.80
+      slurpodromeRace: msm_slimeRace.80
+      slurpodromeSelect: A_msm_slimeSelect.80
+      slurpodromeStart: msm_slimeStart.80
+      slurpodromeWin: msm_slimeWin.80
+      win: msm_win.80
+- background: Mazeana
+  name: Mazeana
+  download:
+  - https://nikkums.io/cswt/Backgrounds/Mazeana.background.zip
+  - https://drive.google.com/uc?export=download&id=1-dIvVdDSwG_zz8akC_0xkXSbKNUno6la
+  mapIcon: Mazeana
+  music:
+      map: arishutup.80
+  

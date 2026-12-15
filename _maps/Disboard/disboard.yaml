@@ -7,7 +7,7 @@ theme: DragonQuest
 initialCash: 3000
 targetAmount: 25000
 baseSalary: 300
-salaryIncrement: 200
+salaryIncrement: 175
 maxDiceRoll: 8
 frbFile1: disboard1
 frbFile2: disboard2
@@ -19,9 +19,8 @@ districtNames:
   en:
   - Elkia North
   - Elkia South
-  - Lucia SE
-  - Lucia SW
-  - Oceando
+  - Lucia E
+  - Lucia W
   - East. Union
   - Ariena Wst
   - Ariena Est
@@ -65,6 +64,19 @@ tourMode:
   opponent3: Luigi
   clearRank: 2
 changelog:
+  - version: 5
+    changed:
+      - Removed doors, replaced with Event 51
+      - Path added connecting Avant Heim to Red Moon in State 2
+      - Minor changes to square positions to fit within board size constraints, pathing otherwise unaffected
+  - version: 4
+    changed:
+      - Salary increment decreased from 200 to 175
+      - Oceando (Southernmost District) removed and replaced with a door. This will remove the glitchy effect of having too many squares
+      - Eastern Union (Innermost District) reduced in size
+      - Easternmost vacant plot moved
+      - Venture Square replaced with Arcade
+      - Top Take-a-Break replaced with Arcade
   - version: 3
     added:
       - Race music

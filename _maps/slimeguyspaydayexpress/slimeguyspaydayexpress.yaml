@@ -4,21 +4,25 @@ desc:
   en: All aboard the Mushroom Kingdom's high speed, non-stop & squishy railway system. One ticket takes you straight to your next payday destination! Well...that is as long as none of the passengers step on the switches...
 ruleSet: Standard
 theme: DragonQuest
-initialCash: 2400
+initialCash: 2300
 targetAmount: 20000
 baseSalary: 350
-salaryIncrement: 250
+salaryIncrement: 200
 maxDiceRoll: 6
-frbFile1: SGPE01s
-frbFile2: SGPE02s
-frbFile3: SGPE03s
-frbFile4: SGPE04s
+frbFiles:
+- SGPE01s
+- SGPE02s
+- SGPE03s
+- SGPE04s
+- SGPE05s
+- SGPE06s
+- SGPE07s
+- SGPE08s
 background: bg109altSE
 mapIcon: paydayexpress
 music:
   download: 
    - https://nikkums.io/cswt/BGM/slimeguyspaydayexpress.music.zip
-   - https://drive.google.com/uc?export=download&id=1BlVJJKl3YgEJLxyl8U1UQSmSHWwNoW7C
   map: slimeguyspaydayexpressMAP.50
   stock: slimeguyspaydayexpressSTOCK.50
   ventureCards: slimeguyspaydayexpressVENTURE.50
@@ -42,6 +46,34 @@ tourMode:
   opponent3: Toad
   clearRank: 2
 changelog:
+  - version: 7
+    changed:
+      - Removed the purple backstreet in the engine car, and changed the destination for the one in the train to lead to event square 58 right by the door
+      - Added waypoints so that players can choose to go through the door from square 58 or walk back into the train car instead, total paths remained the same
+      - Moved the loaction of the Arcade to where the portal used to be
+      - Broke up the properties a bit in the engine car by placing different squares there and made those two districts consist of 5 properties
+      - Added a 67 event square to the board replacing the x4 buyout
+      - Moved the location of the purple portal to a different train car so that the door to the bank and it aren't ever in a similar spot. 
+  - version: 6
+    changed:
+      - Reverted board back to version 1
+      - Added 4 properties to the board near the bank
+      - Removed cameo event squares
+      - Relocated all the backstreets to make their destinations easier to predict
+      - Added 4 other states. In these states 5-8 the backstreets lead to the other set of suits and the warp to the bank square moves to the bottom of the train.
+      - Included a door that mimmicks the happening from the Mario Party level. It leads to the front of the train, coincidentally also fixes the cameo softlock.
+      - Lowered starting cash and increments slightly. 
+      - Adjusted some property prices, their locations on the board, and replaced the 8 vacant plots with regular properties. 
+      - Adjusted some event squares and venture cards.
+  - version: 5
+    changed:
+      - Fixed a path error in board state 1
+  - version: 4
+    changed:
+      - Repurposed some squares in order to include the train station
+      - Rearranged the districts to be split again
+      - Added two doors at the train station that lead to either the bank or the rear train car
+      - Changed Venture Card 125 to 106
   - version: 3
     changed:
       - Districts 8 and 9 by the bank now consist of 5 properties each.
@@ -60,7 +92,7 @@ changelog:
 authors:
   - name: phellen007
 ventureCards:
-  - 1  #   1 Adventurous turning point! You can choose which way to move on your next go, (player's name).
+  - 0  #   1 Adventurous turning point! You can choose which way to move on your next go, (player's name).
   - 1  #   2 Venture on! Roll the die again and move forward.
   - 1  #   3 Venture through space! Zoom over to any non-venture, non-suit square you like!
   - 1  #   4 Moneymaking venture! Roll the die and get 40 times the number shown in gold coins from the player in 1st place!
@@ -78,8 +110,8 @@ ventureCards:
   - 0  #  16 Random venture! Shops expand in three districts picked at random!
   - 1  #  17 Special bonus! You receive half of your salary!
   - 0  #  18 Misadventure! The bank is forcibly buying you out! You're compelled to sell a shop for only twice its value.
-  - 1  #  19 Price hike venture! Your shop prices go up by 30% until your next turn.
-  - 1  #  20 Revaluation venture! You can expand any one of your shops by 20%.
+  - 0  #  19 Price hike venture! Your shop prices go up by 30% until your next turn.
+  - 0  #  20 Revaluation venture! You can expand any one of your shops by 20%.
   - 1  #  21 Random venture! You receive 20 stocks in a district picked at random!
   - 1  #  22 Cashback venture! You can sell a shop back to the bank for twice its shop value.
   - 0  #  23 Revaluation venture! You can expand any one of your shops by 50%.
@@ -87,18 +119,18 @@ ventureCards:
   - 1  #  25 Misadventure! Your shop prices halve until your next turn!
   - 1  #  26 Lucky venture! You get a big commission until your next turn!
   - 1  #  27 Special bonus! You receive 27 times the number of shops you own in gold coins from the bank!
-  - 1  #  28 Cameo adventure! A goodybag appears!
-  - 0  #  29 Freebie! Take a Heart!
+  - 0  #  28 Cameo adventure! A goodybag appears!
+  - 1  #  29 Freebie! Take a Heart!
   - 0  #  30 Venture on! All shops charge a 100G flat rate! Now roll the die and move again.
-  - 1  #  31 Random venture! Shops expand by 10% in a district picked at random!
-  - 0  #  32 Random venture! Shops expand by 20% in a district picked at random!
+  - 0  #  31 Random venture! Shops expand by 10% in a district picked at random!
+  - 1  #  32 Random venture! Shops expand by 20% in a district picked at random!
   - 1  #  33 Cashback venture! You can sell a shop back to the bank for three times its shop value.
   - 1  #  34 Dicey adventure! Roll 1/3/5 and your shops close for the day. Roll 2/4/6 and everyone else's shops close.
   - 1  #  35 Stock venture! You can sell stocks you own at 35% above the market value.
-  - 0  #  36 Capital venture! You can pay 100G for the chance to invest in your shops.
+  - 1  #  36 Capital venture! You can pay 100G for the chance to invest in your shops.
   - 0  #  37 Random venture! Shops expand by 30% in a district picked at random!
   - 0  #  38 Stock venture! You can buy stocks in a district of your choice at 10% above the market value.
-  - 0  #  39 Suit venture! Buy a Suit Yourself card for 100G.
+  - 1  #  39 Suit venture! Buy a Suit Yourself card for 100G.
   - 1  #  40 Misadventure! You give away 10% of your ready cash to the player in last place!
   - 1  #  41 Misadventure! Stock prices fall by 10% in a district picked at random!
   - 0  #  42 Misadventure! Stock prices fall by 20% in a district picked at random!
@@ -130,7 +162,7 @@ ventureCards:
   - 0  #  68 Special arcade adventure! You're invited to play Memory Block!
   - 0  #  69 Stock venture! You can sell stocks you own at 20% above the market value.
   - 0  #  70 Special bonus! You get a sudden promotion and receive a salary! (You lose any suits you have.)
-  - 1  #  71 Capital venture! You can invest up to 200G of the bank's money in your shops.
+  - 0  #  71 Capital venture! You can invest up to 200G of the bank's money in your shops.
   - 0  #  72 Dicey adventure! Roll 1/3/5 to take 20 times the number of your shops in gold coins. Roll 2/4/6 to pay the same.
   - 1  #  73 Property venture! You can buy any unowned shop or vacant plot.
   - 0  #  74 Misadventure! You are forced to auction one of your shops (with a starting price of twice the shop's value).
@@ -139,9 +171,9 @@ ventureCards:
   - 1  #  77 Freebie! Take five of each district's stocks.
   - 1  #  78 Property venture! You can buy any unowned shop or vacant plot for 200G more than its value.
   - 0  #  79 Forced buyout! You can buy a vacant plot or shop for three times its value, whether someone else owns it or not.
-  - 0  #  80 Freebie! Take a Spade!
+  - 1  #  80 Freebie! Take a Spade!
   - 1  #  81 Misadventure! All other players can only move forward 1 on their next turn.
-  - 0  #  82 Freebie! Take a Club!
+  - 1  #  82 Freebie! Take a Club!
   - 0  #  83 Dicey adventure! Roll 1/3/5 and warp to a random location. Roll 2/4/6 and everyone else warps.
   - 1  #  84 Moneymaking venture! The winning player must pay you 10% of their ready cash!
   - 0  #  85 Moneymaking venture! Roll the die and get 85 times the number shown in gold coins from the bank!
@@ -151,21 +183,21 @@ ventureCards:
   - 1  #  89 Freebie! All players take a Suit Yourself card!
   - 0  #  90 Price hike venture! All shop prices go up by 30% until your next turn.
   - 0  #  91 Cameo adventure! A healslime appears!
-  - 1  #  92 Cameo adventure! Lakitu appears!
+  - 0  #  92 Cameo adventure! Lakitu appears!
   - 1  #  93 Dicey adventure! Roll 1/3/5 and your shops expand by 10%. Roll 2/4/6 and everyone else's shops expand by 5%.
-  - 0  #  94 Freebie! Take a Diamond!
-  - 1  #  95 Misadventure! You throw an impromptu party. All other players come to your location!
+  - 1  #  94 Freebie! Take a Diamond!
+  - 0  #  95 Misadventure! You throw an impromptu party. All other players come to your location!
   - 1  #  96 Misadventure! All players scramble to another player's location!
   - 0  #  97 Stock rise venture! Increase stock value by 20% in a district of your choice.
   - 1  #  98 Forced buyout! You can buy a vacant plot or shop for four times its value, whether someone else owns it or not.
   - 1  #  99 Freebie! What's inside...?
   - 1  # 100 Freebie! Take a Suit Yourself card!
   - 0  # 101 Special bonus! Your shops all grow by 21%!
-  - 0  # 102 Moneymaking venture! Roll the die and get 33 times the number shown in gold coins from all other players!
+  - 1  # 102 Moneymaking venture! Roll the die and get 33 times the number shown in gold coins from all other players!
   - 0  # 103 Misadventure! The values of all your shops drop by 25%!
   - 0  # 104 Misadventure! You give everyone 80G each!
   - 0  # 105 Moneymaking venture! Roll the die and get the number shown x your level x 40G from the bank!
-  - 0  # 106 Freebie! Roll the die and get half the number shown of Suit Yourself cards! (Decimals will be rounded down.)
+  - 1  # 106 Freebie! Roll the die and get half the number shown of Suit Yourself cards! (Decimals will be rounded down.)
   - 0  # 107 Revaluation venture! You can expand any one of your shops by 30%.
   - 0  # 108 Cashback venture! You can sell a shop back to the bank for four times its shop value.
   - 0  # 109 Revaluation venture! You can expand any one of your shops by 75%.
@@ -176,7 +208,7 @@ ventureCards:
   - 0  # 114 Moneymaking venture! Take your level times 40G from all other players!
   - 0  # 115 Misadventure! All other players can only move forward 7 on their next turn.
   - 0  # 116 Moneymaking venture! Roll the die and get 60 times the number shown in gold coins from the player in 1st place!
-  - 1  # 117 Adventurous turning point! Everyone gets to choose which way to move on their next go.
+  - 0  # 117 Adventurous turning point! Everyone gets to choose which way to move on their next go.
   - 0  # 118 Lucky venture! You get a really big commission until your next turn!
   - 0  # 119 Misadventure! You give 20% of your ready cash to the player in last place!
   - 0  # 120 Misadventure! You drop your wallet and lose 20% of your ready cash!
@@ -188,3 +220,5 @@ ventureCards:
   - 0  # 126 Revaluation venture! Roll the die and expand your shops by 2% for each number.
   - 0  # 127 Special arcade adventure! You're invited to play Round the Blocks and Memory Block!
   - 0  # 128 Special bonus! You receive 55 times the number of shops you own in gold coins from the bank!
+tags:
+  - Dead-Ends exist

@@ -1,10 +1,35 @@
 backgrounds: backgrounds.yml
 0:
+  0:
+    placeholder.zip:
+    placeholder.zip:
+    placeholder.zip:
+    placeholder.zip:
+    placeholder.zip:
+    placeholder.zip:
+  1:
+    placeholder.zip:
+    placeholder.zip:
+    placeholder.zip:
+    placeholder.zip:
+    placeholder.zip:
+    placeholder.zip:
+  2:
+    placeholder.zip:
+    placeholder.zip:
+    placeholder.zip:
+    placeholder.zip:
+    placeholder.zip:
+    placeholder.zip:
+1:
   #practiceBoard: DeathStarfish
   0:
     AegisRim.zip:
       urls:
       - https://nikkums.io/cswt/Maps/AegisRim.zip
+    AeosIsland.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/AeosIsland.zip
     AlefgardB.zip:
       urls:
       - https://nikkums.io/cswt/Maps/AlefgardB.zip
@@ -17,9 +42,18 @@ backgrounds: backgrounds.yml
     thebackstreets.zip:
       urls:
       - https://nikkums.io/cswt/Maps/thebackstreets.zip
+    Balance.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/Balance.zip
+    BalatroBoard.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/BalatroBoard.zip
     birdosbigtop.zip:
       urls:
       - https://nikkums.io/cswt/Maps/birdosbigtop.zip
+    bowsersgalaxyreactor.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/bowsersgalaxyreactor.zip
     CastawayBayCSide.zip:
       urls:
       - https://nikkums.io/cswt/Maps/CastawayBayCSide.zip
@@ -35,6 +69,9 @@ backgrounds: backgrounds.yml
     Colony9.zip:
       urls:
       - https://nikkums.io/cswt/Maps/Colony9.zip
+    Ennesan55.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/Ennesan55.zip
     DeathStarfish.zip:
       practiceBoard: true
       urls:
@@ -51,6 +88,9 @@ backgrounds: backgrounds.yml
     Ennesan06.zip:
       urls:
       - https://nikkums.io/cswt/Maps/Ennesan06.zip
+    Ennesan07.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/Ennesan07.zip
     Ennesan10.zip:
       urls:
       - https://nikkums.io/cswt/Maps/Ennesan10.zip
@@ -72,13 +112,16 @@ backgrounds: backgrounds.yml
     Ennesan25.zip:
       urls:
       - https://nikkums.io/cswt/Maps/Ennesan25.zip
+  1:
     Ennesan29.zip:
       urls:
       - https://nikkums.io/cswt/Maps/Ennesan29.zip
-  1:
     Ennesan30B.zip:
       urls:
       - https://nikkums.io/cswt/Maps/Ennesan30B.zip
+    Ennesan33.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/Ennesan33.zip
     Ennesan39B.zip:
       urls:
       - https://nikkums.io/cswt/Maps/Ennesan39B.zip
@@ -100,15 +143,36 @@ backgrounds: backgrounds.yml
     Ennesan48.zip:
       urls:
       - https://nikkums.io/cswt/Maps/Ennesan48.zip
+    Ennesan49.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/Ennesan49.zip
+    Ennesan51.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/Ennesan51.zip
+    Ennesan52C.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/Ennesan52C.zip
+    Ennesan56.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/Ennesan56.zip
+    Ennesan60.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/Ennesan60.zip
     FacingWorlds.zip:
       urls:
       - https://nikkums.io/cswt/Maps/FacingWorlds.zip
     Fillmore.zip:
       urls:
       - https://nikkums.io/cswt/Maps/Fillmore.zip
+    FlowerCupTournament.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/FlowerCupTournament.zip
     fortunapolis.zip:
       urls:
       - https://nikkums.io/cswt/Maps/fortunapolis.zip
+    MLRPG6_fortzokket.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/MLRPG6_fortzokket.zip
     FortuneGateFG1.zip:
       urls:
       - https://nikkums.io/cswt/Maps/FortuneGateFG1.zip
@@ -121,12 +185,24 @@ backgrounds: backgrounds.yml
     giantbeanstalk.zip:
       urls:
       - https://nikkums.io/cswt/Maps/giantbeanstalk.zip
+    Gladius.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/Gladius.zip
+    GoddessCrest.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/GoddessCrest.zip
     GoodybagLair.zip:
       urls:
       - https://nikkums.io/cswt/Maps/GoodybagLair.zip
+    mandala.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/mandala.zip
     HighRise.zip:
       urls:
       - https://nikkums.io/cswt/Maps/HighRise.zip
+    HillbillyHell.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/HillbillyHell.zip
     InsideOut.zip:
       urls:
       - https://nikkums.io/cswt/Maps/InsideOut.zip
@@ -145,19 +221,31 @@ backgrounds: backgrounds.yml
     KoopaTycoonTown.zip:
       urls:
       - https://nikkums.io/cswt/Maps/KoopaTycoonTown.zip
+  2:
+    LostHex.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/LostHex.zip
     luigismansion.zip:
       urls:
       - https://nikkums.io/cswt/Maps/luigismansion.zip
-  2:
     mp9_magmine.zip:
       urls:
       - https://nikkums.io/cswt/Maps/mp9_magmine.zip
-    MidgarTransit.zip:
+    Mazeana.zip:
       urls:
-      - https://nikkums.io/cswt/Maps/MidgarTransit.zip
+      - https://nikkums.io/cswt/Maps/Mazeana.zip
+    pacparty_mirageoasis.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/pacparty_mirageoasis.zip
     NLA.zip:
       urls:
       - https://nikkums.io/cswt/Maps/NLA.zip
+    olympusavenue.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/olympusavenue.zip
+    OnionOcean.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/OnionOcean.zip
     pacman.zip:
       urls:
       - https://nikkums.io/cswt/Maps/pacman.zip  
@@ -185,12 +273,24 @@ backgrounds: backgrounds.yml
     returntolighthouseisland.zip:
       urls:
       - https://nikkums.io/cswt/Maps/returntolighthouseisland.zip
+    Ritual.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/Ritual.zip
+    SeeSaw.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/SeeSaw.zip
     Shibuya.zip:
       urls:
       - https://nikkums.io/cswt/Maps/Shibuya.zip
-    SkyTower.zip:
+    slimeguyspaydayexpressplatformB.zip:
       urls:
-      - https://nikkums.io/cswt/Maps/SkyTower.zip
+      - https://nikkums.io/cswt/Maps/slimeguyspaydayexpressplatformB.zip
+    smg2_spacestorm.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/smg2_spacestorm.zip
+    pacparty_spookyhallow.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/pacparty_spookyhallow.zip
     Squid.zip:
       urls:
       - https://nikkums.io/cswt/Maps/Squid.zip
@@ -206,52 +306,30 @@ backgrounds: backgrounds.yml
     superbowserstrackway.zip:
       urls:
       - https://nikkums.io/cswt/Maps/superbowserstrackway.zip
+    tetrisfs.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/tetrisfs.zip
     ToadsHouse.zip:
       urls:
       - https://nikkums.io/cswt/Maps/ToadsHouse.zip
     ToadsTreasureHunt.zip:
       urls:
       - https://nikkums.io/cswt/Maps/ToadsTreasureHunt.zip
-    TurtleFortress.zip:
-      urls:
-      - https://nikkums.io/cswt/Maps/TurtleFortress.zip
     VennDiagram.zip:
       urls:
       - https://nikkums.io/cswt/Maps/VennDiagram.zip
     litbus.zip:
       urls:
       - https://nikkums.io/cswt/Maps/litbus.zip
+    WaddleDee.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/WaddleDee.zip
     WiiU.zip:
       urls:
       - https://nikkums.io/cswt/Maps/WiiU.zip
-    Yevon.zip:
-      urls:
-      - https://nikkums.io/cswt/Maps/Yevon.zip
     Yoshi.zip:
       urls:
       - https://nikkums.io/cswt/Maps/Yoshi.zip
     yoshicloud.zip:
       urls:
       - https://nikkums.io/cswt/Maps/yoshicloud.zip
-1:
-  0:
-    placeholder.zip:
-    placeholder.zip:
-    placeholder.zip:
-    placeholder.zip:
-    placeholder.zip:
-    placeholder.zip:
-  1:
-    placeholder.zip:
-    placeholder.zip:
-    placeholder.zip:
-    placeholder.zip:
-    placeholder.zip:
-    placeholder.zip:
-  2:
-    placeholder.zip:
-    placeholder.zip:
-    placeholder.zip:
-    placeholder.zip:
-    placeholder.zip:
-    placeholder.zip:

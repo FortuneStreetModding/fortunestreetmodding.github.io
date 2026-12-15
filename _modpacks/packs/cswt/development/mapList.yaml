@@ -1,32 +1,37 @@
 backgrounds: backgrounds.yml
 0:
   0:
-    Ennesan39B.zip:
-        urls:
-        - https://nikkums.io/cswt/Maps/Ennesan39B.zip
-    Ennesan43.zip:
-        urls:
-        - https://nikkums.io/cswt/Maps/Ennesan43.zip
-    Ennesan49.zip:
-        urls:
-        - https://nikkums.io/cswt/Maps/Ennesan49.zip
-    Ennesan50.zip:
-        urls:
-        - https://nikkums.io/cswt/Maps/Ennesan50.zip
-    arrowhead.zip:
-        urls:
-        - https://nikkums.io/cswt/Maps/arrowhead.zip
-    Tutorial1.zip:
-        urls:
-        - https://nikkums.io/cswt/Maps/Tutorial1.zip
+    birdosbigtopEE.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/birdosbigtopEE.zip
+    pcup.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/pcup.zip
+    Ennesan29B.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/Ennesan29B.zip
+    CloudyAirship.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/CloudyAirship.zip
+    MonkeyTarget.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/MonkeyTarget.zip
+    BloonCircles.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/BloonCircles.zip
   1:
-    OnionOcean.zip:
-        urls:
-        - https://nikkums.io/cswt/Maps/OnionOcean.zip
-    pacparty_mirageoasis.zip:
-        urls:
-        - https://nikkums.io/cswt/Maps/pacparty_mirageoasis.zip
-    placeholder.zip:
+    lumaslanding.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/lumaslanding.zip
+    Mindgames.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/Mindgames.zip
+    ToadetteBikeRally.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/ToadetteBikeRally.zip
+    arrowhead.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/arrowhead.zip
     placeholder.zip:
     placeholder.zip:
   2:
@@ -39,50 +44,28 @@ backgrounds: backgrounds.yml
       practiceBoard: true
 1:
   0:
-    Ennesan30A.zip:
-      urls:
-      - https://nikkums.io/cswt/Maps/Ennesan30A.zip
-    Ennesan20.zip:
-      urls:
-      - https://nikkums.io/cswt/Maps/Ennesan20.zip
-    WiiU.zip:
-      urls:
-      - https://nikkums.io/cswt/Maps/WiiU.zip
-    giantbeanstalk.zip:
-      urls:
-      - https://nikkums.io/cswt/Maps/giantbeanstalk.zip
-    POWBlock.zip:
-      urls:
-      - https://nikkums.io/cswt/Maps/POWBlock.zip
-    EternaCity.zip:
-      urls:
-      - https://nikkums.io/cswt/Maps/EternaCity.zip
-  1:
-    Agency.zip:
-      urls:
-      - https://nikkums.io/cswt/Maps/Agency.zip
-    Sandsea.zip:
-      urls:
-      - https://nikkums.io/cswt/Maps/Sandsea.zip
-    Gladius.zip:
-      urls:
-      - https://nikkums.io/cswt/Maps/Gladius.zip
-    Heliodor.zip:
-      urls:
-      - https://nikkums.io/cswt/Maps/Heliodor.zip
-    PalmBrinks.zip:
-      urls:
-      - https://nikkums.io/cswt/Maps/PalmBrinks.zip
-    RoamerEncampment.zip:
-      urls:
-      - https://nikkums.io/cswt/Maps/RoamerEncampment.zip
-  2:
     slimeguyspaydayexpress.zip:
       urls:
       - https://nikkums.io/cswt/Maps/slimeguyspaydayexpress.zip
-    bowsersgalaxyreactor.zip:
-        urls:
-        - https://nikkums.io/cswt/Maps/bowsersgalaxyreactor.zip
+    Ennesan20.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/Ennesan20.zip
+    Sandsea.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/Sandsea.zip
+    placeholder.zip:
+    placeholder.zip:
+    placeholder.zip:
+  1:
+    placeholder.zip:
+    placeholder.zip:
+    placeholder.zip:
+    placeholder.zip:
+    placeholder.zip:
+    placeholder.zip:
+  2:
+    placeholder.zip:
+    placeholder.zip:
     placeholder.zip:
     placeholder.zip:
     placeholder.zip:
