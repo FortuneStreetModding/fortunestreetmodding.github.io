@@ -3,13 +3,15 @@ import os
 import tempfile
 import sys
 
+from pathlib import Path
+
 UI_MSGS_ALL = {
-	4292: "Custom Boards: Boards which were created by the Custom Street Modding Community",
-	4293: "Unused. Do not click.",
-	4294: "Custom Boards",
-	4295: "Do Not Click",
-	4309: "Main Menu",
-	4311: "Unused",
+	4292: "Unused. Do not click. We're hoping to get rid of this menu option soon!",
+	4293: "Custom Boards: Boards which were created by the Custom Street Modding Community",
+	4294: "Do Not Click",
+	4295: "Custom Boards",
+	4309: "Unused",
+	4311: "Main Menu",
 	4313: "UNSUPPORTED. Use at own risk!",
 	4314: "UNSUPPORTED. Use at own risk!",
 	4316: "Tutorial: Learn the rules of the game whilst playing on a special practice board.",
@@ -18,14 +20,14 @@ UI_MSGS_ALL = {
 	4320: "Start the tutorial?",
 	4381: "You've completed all available tours!",
 	4382: "You've completed all available tours!",
-	4446: "Tour Mode",
-	4447: "Unused",
-	4476: "Free Play",
-	4477: "Unused",
-	4812: "Custom Boards",
-	4813: "Unused",
-	4945: "Custom Boards",
-	4946: "Unused",
+	4446: "Unused",
+	4447: "Tour Mode",
+	4476: "Unused",
+	4477: "Free Play",
+	4812: "Unused",
+	4813: "Custom Boards",
+	4945: "Unused",
+	4946: "Custom Boards",
 }
 
 UI_MSGS = {
@@ -87,9 +89,11 @@ UI_MSGS = {
 	}
 }
 
+
 def replUiMessages(msgDict, toReplaceWith):
 	for k,v in toReplaceWith.items():
 		msgDict[k] = v
+
 
 def replTitleImages(locale, arcDir, modpackDir):
 	gameSeqTitleAll = os.path.join(modpackDir, 'cswt/game_sequence_title_ALL.arc')
@@ -104,13 +108,33 @@ def replTitleImages(locale, arcDir, modpackDir):
 			#print(tplPath, file=sys.stderr)
 			pycsmm.convertPngToTpl(dirEntry.path, tplPath)
 
+
+def replCharacterIcons(arcDir, modpackDir):
+	arcFileDir = Path(*Path(arcDir).parts[Path(arcDir).parts.index('game'):])
+	arcFileDirStr = str(arcFileDir)
+
+	charaDirAll = os.path.join(modpackDir, arcFileDirStr)
+
+	for dirEntry in os.scandir(charaDirAll):
+		tplPath = os.path.join(arcDir, 'arc/timg', os.path.splitext(dirEntry.name)[0] + '.tpl')
+		#print(tplPath, file=sys.stderr)
+		pycsmm.convertPngToTpl(dirEntry.path, tplPath, "RGB5A3")
+
+
+def replCharacterDartIcons(locale, brresDir, modpackDir):
+	gameCharacterIconDarts = os.path.join(modpackDir, 'game/mg_darts.brres/icons')
+	for dirEntry in os.scandir(gameCharacterIconDarts):
+		texPath = os.path.join(brresDir, 'Textures(NW4R)', os.path.splitext(dirEntry.name)[0])
+		pycsmm.convertPngToTex(dirEntry.path, texPath)
+
 MODID = __name__
 
-class Mod(pycsmm.CSMMMod, pycsmm.GeneralInterface, pycsmm.ArcFileInterface, pycsmm.UiMessageInterface):
+class Mod(pycsmm.CSMMMod, pycsmm.GeneralInterface, pycsmm.ArcFileInterface, pycsmm.BrresFileInterface, pycsmm.UiMessageInterface):
 	def __init__(self):
 		pycsmm.CSMMMod.__init__(self)
 		pycsmm.GeneralInterface.__init__(self)
 		pycsmm.ArcFileInterface.__init__(self)
+		pycsmm.BrresFileInterface.__init__(self)
 		pycsmm.UiMessageInterface.__init__(self)
 	def modId(self):
 		return MODID
@@ -165,6 +189,9 @@ class Mod(pycsmm.CSMMMod, pycsmm.GeneralInterface, pycsmm.ArcFileInterface, pycs
 			# 1.5x speedup
 			mainDol.seek(mapper.boomToFileAddress(0x80818fa8))
 			mainDol.write(b'\x3F\xB0\x03\x47')
+			# change auction timer to account for speedup
+			mainDol.seek(mapper.boomToFileAddress(0x80815730))
+			mainDol.write((7).to_bytes(4,'big'))
 			# Memory Block: Always Small Blocks
 			mainDol.seek(mapper.boomToFileAddress(0x800eec88))
 			mainDol.write(b'\x3B\xC0\x00\x00')
@@ -182,6 +209,16 @@ class Mod(pycsmm.CSMMMod, pycsmm.GeneralInterface, pycsmm.ArcFileInterface, pycs
 			# Fix AI 98-Stock Exploit (makes AI tank your stocks even if you have 98 or fewer)
 			mainDol.seek(mapper.boomToFileAddress(0x800A3C10))
 			mainDol.write(b'\x2C\x00\x00\x01')
+			# Skip Splash Screens
+			for dolAddr in (0x10D40, 0x10D44): #0x800159A0, 0x800159A4
+				mainDol.seek(dolAddr)
+				mainDol.write(b'\x60\x00\x00\x00')
+			mainDol.seek(0x13220) #0x80017E80
+			mainDol.write(b'\x39\xc0\x00\x01')
+			mainDol.seek(0x13224) #0x80017E84
+			mainDol.write(b'\x91\xdf\x00\x10')
+			mainDol.seek(mapper.boomToFileAddress(0x801e9a18))
+			mainDol.write(b'\x40\x82\x00\x10')
 
 	def saveUiMessages(self):
 		return {f'files/localize/ui_message.{k}.csv':
@@ -198,10 +235,65 @@ class Mod(pycsmm.CSMMMod, pycsmm.GeneralInterface, pycsmm.ArcFileInterface, pycs
 			'it': 'files/game/langIT/game_sequence_title_IT.arc',
 			'uk': 'files/game/langUK/game_sequence_title_UK.arc',
 		}
-		return {
+		title_files = {
 			arcFile:
 			lambda root, gameInstance, modList, arcDir, locale=locale, modpackDir=self.modpackDir(): replTitleImages(locale, arcDir, modpackDir)
 			for locale, arcFile in localeToTitleArcFile.items()
+		}
+
+		characterArcFiles = [
+			'files/game/ui_game_f_aln.arc',
+			'files/game/ui_game_f_bnk.arc',
+			'files/game/ui_game_f_cpa.arc',
+			'files/game/ui_game_f_cpj.arc',
+			'files/game/ui_game_f_ctr.arc',
+			'files/game/ui_game_f_ddk.arc',
+			'files/game/ui_game_f_dkk.arc',
+			'files/game/ui_game_f_dzy.arc',
+			'files/game/ui_game_f_hsn.arc',
+			'files/game/ui_game_f_kkr.arc',
+			'files/game/ui_game_f_knp.arc',
+			'files/game/ui_game_f_krf.arc',
+			'files/game/ui_game_f_lig.arc',
+			'files/game/ui_game_f_mmj.arc',
+			'files/game/ui_game_f_mro.arc',
+			'files/game/ui_game_f_pch.arc',
+			'files/game/ui_game_f_pdn.arc',
+			'files/game/ui_game_f_red.arc',
+			'files/game/ui_game_f_ruo.arc',
+			'files/game/ui_game_f_slm.arc',
+			'files/game/ui_game_f_snd.arc',
+			'files/game/ui_game_f_wlg.arc',
+			'files/game/ui_game_f_wro.arc',
+			'files/game/ui_game_f_ygs.arc',
+			'files/game/ui_game_f_yss.arc',
+			'files/game/ui_game_f_zsc.arc',
+		]
+		character_files = {
+			arcFile:
+			lambda root, gameInstance, modList, arcDir, locale="", modpackDir=self.modpackDir(): replCharacterIcons(arcDir, modpackDir)
+			for arcFile in characterArcFiles
+		}
+
+		all_files = {**title_files, **character_files}
+
+		return all_files
+
+
+	def modifyBrresFile(self):
+		localeToTitleBrresFile = {
+			'ja': 'files/game/mg_darts.brres',
+			'en': 'files/game/langEN/mg_darts_EN.brres',
+			'de': 'files/game/langDE/mg_darts_DE.brres',
+			'su': 'files/game/langES/mg_darts_ES.brres',
+			'fr': 'files/game/langFR/mg_darts_FR.brres',
+			'it': 'files/game/langIT/mg_darts_IT.brres',
+			'uk': 'files/game/langUK/mg_darts_UK.brres',
+		}
+		return {
+			brresFile:
+			lambda root, gameInstance, modList, brresDir, locale=locale, modpackDir=self.modpackDir(): replCharacterDartIcons(locale, brresDir, modpackDir)
+			for locale, brresFile in localeToTitleBrresFile.items()
 		}
 
 mod = Mod()

@@ -1,40 +1,38 @@
 backgrounds: backgrounds.yml
 0:
   0:
-    Ennesan43.zip:
-        urls:
-        - https://nikkums.io/cswt/Maps/Ennesan43.zip
-    Ennesan49.zip:
-        urls:
-        - https://nikkums.io/cswt/Maps/Ennesan49.zip
-    Ennesan50.zip:
-        urls:
-        - https://nikkums.io/cswt/Maps/Ennesan50.zip
-    Ennesan51.zip:
-        urls:
-        - https://nikkums.io/cswt/Maps/Ennesan51.zip
-    arrowhead.zip:
-        urls:
-        - https://nikkums.io/cswt/Maps/arrowhead.zip
-    Tutorial1.zip:
-        urls:
-        - https://nikkums.io/cswt/Maps/Tutorial1.zip
+    birdosbigtopEE.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/birdosbigtopEE.zip
+    pcup.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/pcup.zip
+    Ennesan29B.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/Ennesan29B.zip
+    CloudyAirship.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/CloudyAirship.zip
+    MonkeyTarget.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/MonkeyTarget.zip
+    BloonCircles.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/BloonCircles.zip
   1:
-    OnionOcean.zip:
-        urls:
-        - https://nikkums.io/cswt/Maps/OnionOcean.zip
-    pacparty_mirageoasis.zip:
-        urls:
-        - https://nikkums.io/cswt/Maps/pacparty_mirageoasis.zip
-    YHtWtG.zip:
-        urls:
-        - https://nikkums.io/cswt/Maps/YHtWtG.zip
-    BalatroBoard.zip:
-        urls:
-        - https://nikkums.io/cswt/Maps/BalatroBoard.zip
-    Blackmarket.zip:
-        urls:
-        - https://nikkums.io/cswt/Maps/Blackmarket.zip
+    lumaslanding.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/lumaslanding.zip
+    Mindgames.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/Mindgames.zip
+    ToadetteBikeRally.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/ToadetteBikeRally.zip
+    arrowhead.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/arrowhead.zip
+    placeholder.zip:
     placeholder.zip:
   2:
     placeholder.zip:
@@ -46,58 +44,30 @@ backgrounds: backgrounds.yml
       practiceBoard: true
 1:
   0:
-    Ennesan07.zip:
-      urls:
-      - https://nikkums.io/cswt/Maps/Ennesan07.zip
-    Ennesan09.zip:
-      urls:
-      - https://nikkums.io/cswt/Maps/Ennesan09.zip
-    Ennesan20.zip:
-      urls:
-      - https://nikkums.io/cswt/Maps/Ennesan20.zip
-    Ennesan30A.zip:
-      urls:
-      - https://nikkums.io/cswt/Maps/Ennesan30A.zip
-    Ennesan33.zip:
-      urls:
-      - https://nikkums.io/cswt/Maps/Ennesan33.zip
-    WiiU.zip:
-      urls:
-      - https://nikkums.io/cswt/Maps/WiiU.zip
-  1:
-    giantbeanstalk.zip:
-      urls:
-      - https://nikkums.io/cswt/Maps/giantbeanstalk.zip
-    POWBlock.zip:
-      urls:
-      - https://nikkums.io/cswt/Maps/POWBlock.zip
-    EternaCity.zip:
-      urls:
-      - https://nikkums.io/cswt/Maps/EternaCity.zip
-    Agency.zip:
-      urls:
-      - https://nikkums.io/cswt/Maps/Agency.zip
-    Sandsea.zip:
-      urls:
-      - https://nikkums.io/cswt/Maps/Sandsea.zip
-    Gladius.zip:
-      urls:
-      - https://nikkums.io/cswt/Maps/Gladius.zip
-  2:
-    Heliodor.zip:
-      urls:
-      - https://nikkums.io/cswt/Maps/Heliodor.zip
-    PalmBrinks.zip:
-      urls:
-      - https://nikkums.io/cswt/Maps/PalmBrinks.zip
-    RoamerEncampment.zip:
-      urls:
-      - https://nikkums.io/cswt/Maps/RoamerEncampment.zip
     slimeguyspaydayexpress.zip:
       urls:
       - https://nikkums.io/cswt/Maps/slimeguyspaydayexpress.zip
-    ToadsTreasureHunt.zip:
+    Ennesan20.zip:
       urls:
-      - https://nikkums.io/cswt/Maps/ToadsTreasureHunt.zip
+      - https://nikkums.io/cswt/Maps/Ennesan20.zip
+    Sandsea.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/Sandsea.zip
+    placeholder.zip:
+    placeholder.zip:
+    placeholder.zip:
+  1:
+    placeholder.zip:
+    placeholder.zip:
+    placeholder.zip:
+    placeholder.zip:
+    placeholder.zip:
+    placeholder.zip:
+  2:
+    placeholder.zip:
+    placeholder.zip:
+    placeholder.zip:
+    placeholder.zip:
+    placeholder.zip:
     placeholder.zip:
       practiceBoard: true
