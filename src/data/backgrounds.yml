@@ -1343,4 +1343,12 @@
   mapIcon: Mazeana
   music:
       map: arishutup.80
+- background: ClockTown
+  name: ClockTown
+  download:
+  - https://drive.google.com/uc?export=download&id=1YCVpoaIEgJ1E-umersYR9hmfJ2TmQtis
+  mapIcon: ClockTown
+  music:
+      map: ClockTown.50
+      targetMet: BossBattle.50
   
