@@ -32,7 +32,9 @@ backgrounds: backgrounds.yml
     arrowhead.zip:
       urls:
       - https://nikkums.io/cswt/Maps/arrowhead.zip
-    placeholder.zip:
+    ClockTown.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/ClockTown.zip
     placeholder.zip:
   2:
     placeholder.zip:
