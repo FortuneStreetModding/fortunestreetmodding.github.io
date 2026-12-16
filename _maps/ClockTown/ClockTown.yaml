@@ -14,7 +14,8 @@ frbFiles:
 background: clocktown
 mapIcon: ClockTown
 music:
-  download: https://nikkums.io/cswt/BGM/ClockTown.music.zip
+  download:
+    - https://nikkums.io/cswt/BGM/ClockTown.music.zip
   map:
   - ClockTown.50
   targetMet: BossBattle.50
