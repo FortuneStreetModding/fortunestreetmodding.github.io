@@ -1,0 +1,44 @@
+name:
+  en: Clock Town
+desc:
+  en: Based on Clock Town from Majora's Mask. Can you get to the target before the moon crushes town in 72 hours?
+ruleSet: Standard
+theme: DragonQuest
+initialCash: 2000
+targetAmount: 20000
+baseSalary: 300
+salaryIncrement: 200
+maxDiceRoll: 7
+frbFiles:
+  - ClockTown
+background: clocktown
+mapIcon: ClockTown
+music:
+  download: https://nikkums.io/cswt/BGM/ClockTown.music.zip
+  map:
+  - ClockTown.50
+  targetMet: BossBattle.50
+tourMode:
+  bankruptcyLimit: 1
+  opponent1: Yoshi
+  opponent2: Birdo
+  opponent3: Toad
+  clearRank: 2
+changelog:
+  - version: 1
+    added:
+      - Initial Release
+authors:
+  - name: Raxby
+    url: https://bsky.app/profile/raxby.bsky.social
+districtNames:
+  en:
+    - Deku
+    - Goron
+    - Zora
+    - Romani
+    - Keaton
+    - Kafei
+    - Bunny Hood
+    - Gibdo
+    - Great Fairy
