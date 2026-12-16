@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@astrojs/check": "^0.7.0",
-    "@astrojs/solid-js": "^4.4.0",
+    "@astrojs/solid-js": "^7.1.2",
     "@popperjs/core": "^2.11.8",
     "@rollup/plugin-yaml": "^4.1.2",
     "@types/bootstrap": "^5.2.10",
@@ -32,8 +32,8 @@
     "typescript": "^5.5.2"
   },
   "devDependencies": {
-    "json-schema-to-typescript": "^14.0.5",
-    "rimraf": "^5.0.7",
+    "json-schema-to-typescript": "^16.0.0",
+    "rimraf": "^6.1.5",
     "sass": "^1.77.6"
   }
 }
