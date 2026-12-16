@@ -30,7 +30,7 @@ changelog:
       - Initial Release
 authors:
   - name: Raxby
-  - url: https://bsky.app/profile/raxby.bsky.social
+    url: https://bsky.app/profile/raxby.bsky.social
 districtNames:
   en:
     - Deku
