@@ -86,7 +86,7 @@ music:
     - https://nikkums.io/cswt/BGM/academycity.music.zip
   map: AcademyCityMedley.43
   stock: quietploy
-  ventureCards: judgementnokatsudou
+  ventureCards: ModernWeapons.40
   auction: madness
   targetMet: BreakThrough
   win: railgunt
@@ -107,6 +107,9 @@ tourMode:
   opponent3: Luigi
   clearRank: 2
 changelog:
+  - version: 10
+    changed:
+      - Venture card music changed to 'Modern Weapons'
   - version: 9
     added:
       - Arcade music

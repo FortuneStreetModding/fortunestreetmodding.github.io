@@ -23,20 +23,20 @@ districtNames:
   - Milan
 music:
   download: 
-    - https://nikkums.io/cswt/BGM/bethlehem.music.zip
-  map: BethlehemMedley.43
-  stock: CrossExamination
+    - https://nikkums.io/cswt/BGM/academycity.music.zip
+  map: AcademyCityMedley.43
+  stock: quietploy
   ventureCards: ModernWeapons.40
   auction: madness
-  targetMet: hitthetech
+  targetMet: BreakThrough
   win: railgunt
-  memoryBlock: A_todayatschool.40
-  dartOfGold: A_todayatschool.40
-  roundTheBlocks: A_todayatschool.40
+  memoryBlock: FunnyDays.40
+  dartOfGold: FunnyDays.40
+  roundTheBlocks: FunnyDays.40
   roundTheBlocksWin: 
   roundTheBlocks777: 
-  slurpodromeSelect: A_todayatschool.40
-  slurpodromeRace: A_PanicShort
+  slurpodromeSelect: FunnyDays.40
+  slurpodromeRace: CrossSpeedShort
   slurpodromeStart: 
   slurpodromeWin: 
 tourMode:
@@ -47,6 +47,9 @@ tourMode:
   opponent3: Luigi
   clearRank: 2
 changelog:
+  - version: 7
+    changed:
+      - Music replaced with Academy City's music. It's kinda better.
   - version: 6
     added:
       - One more square in Milan district, moved Vacant Plot there
