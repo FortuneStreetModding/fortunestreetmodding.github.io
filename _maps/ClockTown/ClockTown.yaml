@@ -11,7 +11,7 @@ salaryIncrement: 200
 maxDiceRoll: 7
 frbFiles:
   - ClockTown
-background: clocktown
+background: ClockTown
 mapIcon: ClockTown
 music:
   download:
