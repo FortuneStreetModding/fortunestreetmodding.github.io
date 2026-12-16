@@ -32,8 +32,8 @@
     "typescript": "^5.5.2"
   },
   "devDependencies": {
-    "json-schema-to-typescript": "^14.0.5",
-    "rimraf": "^5.0.7",
+    "json-schema-to-typescript": "^16.0.0",
+    "rimraf": "^6.1.5",
     "sass": "^1.77.6"
   }
 }
