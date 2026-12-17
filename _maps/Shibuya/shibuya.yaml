@@ -102,6 +102,9 @@ tourMode:
   opponent3: Luigi
   clearRank: 2
 changelog:
+  - version: 7
+    changed:
+      - Swapped Spade and Change-of-Suit squares with each other to make 104 loop less powerful
   - version: 6
     changed:
       - Shibuya Scramble District's fifth shop replaced with a take-a-break square
