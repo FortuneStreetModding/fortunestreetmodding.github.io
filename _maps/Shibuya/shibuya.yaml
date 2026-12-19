@@ -102,6 +102,9 @@ tourMode:
   opponent3: Luigi
   clearRank: 2
 changelog:
+  - version: 8
+    changed:
+      - Boon square pathing now omnidirectional
   - version: 7
     changed:
       - Swapped Spade and Change-of-Suit squares with each other to make 104 loop less powerful
