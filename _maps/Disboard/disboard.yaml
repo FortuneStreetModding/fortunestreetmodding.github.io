@@ -64,6 +64,9 @@ tourMode:
   opponent3: Luigi
   clearRank: 2
 changelog:
+  - version: 6
+    changed:
+      - Lots of square changes, including Choose Direction squares at each of the continent exits, and a 3x Buyout square
   - version: 5
     changed:
       - Removed doors, replaced with Event 51
