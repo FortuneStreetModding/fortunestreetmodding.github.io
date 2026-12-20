@@ -102,6 +102,9 @@ tourMode:
   opponent3: Luigi
   clearRank: 2
 changelog:
+  - version: 9
+    changed:
+      - Shop in 104 Building District replaced with x3 Buyout Event Square. This makes the district a 3 shop district.
   - version: 8
     changed:
       - Boon square pathing now omnidirectional
