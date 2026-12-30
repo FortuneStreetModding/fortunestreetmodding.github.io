@@ -55,7 +55,9 @@ backgrounds: backgrounds.yml
     Sandsea.zip:
       urls:
       - https://nikkums.io/cswt/Maps/Sandsea.zip
-    placeholder.zip:
+    Rokkenjima.zip:
+      urls:
+      - https://nikkums.io/cswt/Maps/Rokkenjima.zip
     placeholder.zip:
     placeholder.zip:
   1:

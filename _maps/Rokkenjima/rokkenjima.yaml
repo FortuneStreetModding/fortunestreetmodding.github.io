@@ -48,7 +48,7 @@ music:
   forcedBuyout: clash.50
   domination: horror.50
   bankruptcy: candles.50
-  memoryBlock: A_StuffedDoll
+  memoryBlock: A_StuffedDoll.80
   dartOfGold: A_MonochromeClock
   roundTheBlocks: A_MonochromeClock
   roundTheBlocksWin: A_UminekoPromotion
@@ -65,6 +65,11 @@ tourMode:
   opponent3: Luigi
   clearRank: 2
 changelog:
+  - version: 5
+    changed:
+      - Big pathing update. More freedom to choose your direction. Entering Guesthouse or Mansion requires you to tour the first floor before ascending. Descending to ground level requires you to leave toward the bank.
+      - Square 68 changed to Event 14 - You give everyone 30G each!
+      - Increased volume of A_StuffedDoll to 80
   - version: 4
     changed:
       - Changed background from bg102 to bg102fixed.
